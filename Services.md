@@ -1,4 +1,5 @@
 Default folder to store services: /path/to/project/roxgui/services.
+
 Adjust path in config.ini file's "ServiceDir" tag (if necessary).
 
 Create service via "Create service" button in main view.
