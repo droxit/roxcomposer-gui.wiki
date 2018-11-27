@@ -1,3 +1,0 @@
-List on top right contains available services which are currently not running. Panel "New service" opens a form to create a new service. This service is stored in specified service folder (see config.ini file).
-
-To its left, all services currently running are shown. Each service card contains three buttons. The "trash" button is able to stop corresponding service removing its card from the panel. The "watch" button (with an eye icon) enables / disables the watch functionality, i.e. if current service logs are shown in the log screen. The third "arrow-down" button adds corresponding service at the end of currently chosen pipeline. To get current metadata of each service, just leave the mouse over the corresponding service name.
