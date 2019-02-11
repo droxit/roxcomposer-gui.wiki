@@ -43,7 +43,7 @@ Next, you can add services by searching the available services through the lower
 The services will be displayed in a column, the topmost service being the first in the pipeline, the lowest one being the last. Now, your pipeline might look like this:
 
 
-![a finished pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/add_service_to_pipe.png?raw=true)
+![a finished pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/pipelines.png?raw=true)
 
 
 Notice that you can also start/stop and watch/unwatch your services here.
