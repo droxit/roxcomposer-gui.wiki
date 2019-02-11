@@ -17,7 +17,8 @@ To edit the parameters of a service simply click on them, make your changes and 
 ![edit service parameters](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/edit_service_detail.png?raw=true)
 
 ### 2 - Create new service
-this section will be added soon
+
+**To be added**
 
 Required fields:
 * IP: IPv4 address of service (four numbers between 0 and 255 separated by a dot, e.g. 12.13.14.15).
