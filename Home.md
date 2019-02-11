@@ -52,6 +52,31 @@ Next, you can add services by searching the available services through the lower
 
 ![add services](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/add_service_to_pipe.png?raw=true)
 
-### 3 - Watch your services
-### 4 - Send messages
-### 5 - View the message status and log
+
+The services will be displayed in a column, the topmost service being the first in the pipeline, the lowest one being the last. Now, your pipeline might look like this:
+
+
+![a finished pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/add_service_to_pipe.png?raw=true)
+
+
+Notice that you can also start/stop and watch/unwatch your services here.
+
+### 3 - Send messages
+
+Now that the pipeline is all set and ready you can send your messages to the pipeline, for that go to the pipeline page, select your pipeline, enter your message in the input field below your pipeline and hit send:
+
+
+![send a message to the pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/send_message.png?raw=true)
+
+### 4 - View the message status and log
+
+The message will show up in the **Messages** page where you can view its status and other information.
+
+
+![message status](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/messages.png?raw=true)
+
+
+If you have **enabled logging** for your services (if you are watching the services) there will be log lines once the message has reached them. You can view the log under the **Log** page. Note however, that the delay service does not implement logging and will not show any log lines even if it is being watched.
+
+
+![log](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/logs.png?raw=true)
