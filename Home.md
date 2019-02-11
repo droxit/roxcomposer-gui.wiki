@@ -6,7 +6,7 @@ The ROXcomposer is designed to create your own microservice pipelines easily and
 
 
 
-### 1 - Start Services
+## 1 - Start Services
 To be able to create a pipeline you first need to start the services you want to add on the ROXcomposer. For this, navigate to the **Services** page through the left hand navigation bar. ![Go to services page](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/services.png?raw=true)
 
 In the service page select one of the **available services** in the right panel to get a detailed view of its parameters and state. 
@@ -21,7 +21,7 @@ The services that you want to add to your pipeline **must be running**. To start
 
 Here you can also set the watched status of a service (enable logging) or delete it from your services folder.
 
-### 2 - Create a new pipeline
+## 2 - Create a new pipeline
 Next, you want to create a pipeline with your **running** services. Navigate to the **Pipelines** page and click the **add new pipe** button:
 
 
@@ -48,14 +48,14 @@ The services will be displayed in a column, the topmost service being the first 
 
 Notice that you can also start/stop and watch/unwatch your services here.
 
-### 3 - Send messages
+## 3 - Send messages
 
 Now that the pipeline is all set and ready you can send your messages to the pipeline, for that go to the pipeline page, select your pipeline, enter your message in the input field below your pipeline and hit send:
 
 
 ![send a message to the pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/send_message.png?raw=true)
 
-### 4 - View the message status and log
+## 4 - View the message status and log
 
 The message will show up in the **Messages** page where you can view its status and other information.
 
