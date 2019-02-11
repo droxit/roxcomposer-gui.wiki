@@ -6,6 +6,7 @@ A message is a string that can be sent to a pipeline on the pipeline page. The f
 
 The functionality to attach a file will be added in future versions.
 
+
 ## Message Status
 
 The status of a message and other information can be viewed on the page **Messages**. 
@@ -20,6 +21,7 @@ When a message is still being processed the status will be shown in yellow and w
 
 A 'finalized' message will also show when the pipeline has finished processing the message (**Finished at**) and the **Total processing time**.  
 
+**Warning!** Messages and their status are deleted after a certain time (a day by default).
 
 ## Message Structure
 
