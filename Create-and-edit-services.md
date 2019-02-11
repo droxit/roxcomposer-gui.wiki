@@ -1,6 +1,7 @@
-Navigate to the services page to add new services or edit existing ones.
+This page explains how to edit and create services on the **Services** page.
 
-### 1 - Edit service
+
+## 1 - Edit service
 
 For this tutorial, the delay service has been selected:
 
