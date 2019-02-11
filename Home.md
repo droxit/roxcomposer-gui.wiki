@@ -12,19 +12,6 @@ To be able to create a pipeline you first need to start the services you want to
 In the service page select one of the **available services** in the right panel to get a detailed view of its parameters and state. 
 ![services](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/services_page.png?raw=true)
 
-For this tutorial, the delay service has been selected:
-
-
-![delay service detail view](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/service_detail.png?raw=true)
-
-
-Here you can **start** the service on the ROXcomposer, **watch** it to enable **logging** or **edit its parameters**.
-
-To edit the parameters of a service simply click on them, make your changes and then press the save button in the lower right corner.
-
-
-![edit service parameters](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/edit_service_detail.png?raw=true)
-
 
 The services that you want to add to your pipeline **must be running**. To start or stop a service simply click on the start/stop button in the headline:
 
