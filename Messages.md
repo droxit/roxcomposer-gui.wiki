@@ -21,7 +21,7 @@ When a message is still being processed the status will be shown in yellow and w
 
 A 'finalized' message will also show when the pipeline has finished processing the message (**Finished at**) and the **Total processing time**.  
 
-**Warning!** Messages and their status are deleted after a certain time (a day by default).
+**Warning!** Messages and their status are deleted after a certain time (5 hours by default).
 
 ## Message Structure
 
