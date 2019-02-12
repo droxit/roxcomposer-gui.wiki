@@ -3,7 +3,7 @@ Logs can be viewed in the **Logs** page and are displayed according to its recei
 ![log](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/logs.png?raw=true)
 
 
-Logs are pulled from the ROXconnector and saved to an internal database. Per default, **logs are deleted** from the database **after one day**.
+Logs are pulled from the ROXconnector and saved to an internal database. Per default, **logs are deleted after one day**.
 
 There are different types of logs: **Message logs** and **Service logs**. Message logs contain information about messages that were sent to a pipeline, with the following parameters:
 
