@@ -29,7 +29,7 @@ To **add custom parameters** or delete them use the plus and minus buttons.
 * If you are trying to create a custom json parameter that is not json-readable format it will be interpreted as a string!
 * The parameter keys must be **unique** 
 
-### 2 - Create new service
+## 2 - Create new service
 
 **To be added**
 
@@ -42,7 +42,7 @@ Required fields:
 Optional fields:
 * Output: Path to local file to which service output should be written.
 
-### 3 - Good to know
+## 3 - Good to know
 
 The default folder to store services is `/path/to/project/roxgui/services`.
 If you want to change this ajust the path in the config.ini file's "ServiceDir" tag.
