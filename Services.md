@@ -3,12 +3,13 @@ This page explains how to edit and create services on the **Services** page.
 
 ## 1 - Edit service
 
-For this tutorial, the delay service has been selected:
+To edit an existing service select it using the right hand menu:
 
 ![delay service detail view](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/service_detail.png?raw=true)
 
+Note that the service name is its unique identifier.
 
-Here, you can **start** the service, **watch** it to enable **logging** or **edit its parameters**.
+Once you have selected an existing service, you can **start** the service, **watch** it to enable **logging** or **edit its parameters**.
 
 ### Parameters
 
