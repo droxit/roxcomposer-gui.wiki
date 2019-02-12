@@ -1,15 +1,16 @@
-Pipelines can be created on the pipelines page.
+Pipelines can be created using the Pipelines page.
 
-![a finished pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/pipelines.png?raw=true)
+![example pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/pipelines.png?raw=true)
 
-## 1 - Editing Pipelines
 
-To add new services to a pipeline the service must already be running.
+## 1 - Editing pipelines
 
-## 2 - Sending Messages
+To add a new service to a pipeline, it must already be running.
 
-**Coming soon**
+## 2 - Sending messages
 
-## 3 - Delete Pipelines
+Send a message to chosen pipeline.
 
-Currently, no backend functionality to delete pipelines exists (coming in future updates). The only way to remove an old pipeline is to overwrite it by creating a new pipeline with the same name.
+## 3 - Delete pipelines
+
+Currently, the ROXcomposer backend does not provide the functionality to delete pipelines (coming in future updates). The only way to remove a pipeline is to overwrite it by creating a new pipeline with the same name.
