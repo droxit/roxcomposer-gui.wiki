@@ -7,8 +7,6 @@ To edit an existing service select it using the right hand menu:
 
 ![delay service detail view](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/service_detail.png?raw=true)
 
-Note that the service name is its unique identifier.
-
 Once you have selected an existing service, you can **start** the service, **watch** it to enable **logging** or **edit its parameters**.
 
 ### Parameters
@@ -30,11 +28,15 @@ To **add custom parameters** or delete them, use the plus and minus buttons.
 
 ## 2 - Create new service
 
+You can create your own service by clicking the 'add service' button, which will create an empty template with a few required parameters. Note that the **service name** is also its unique identifier.
+
 Required fields:
 * IP: IPv4 address of service (four numbers between 0 and 255 separated by a dot, e.g. 12.13.14.15).
 * Port: Port number to be used (number between 0 and 65535).
 * Name: Name of service (is also used as name of corresponding JSON file).
 * Classpath: Classpath of service implementation.
+
+If you have an absolute **path** to your service file change the key 'Classpath' to 'Path'. 
 
 Optional fields:
 * Output: Path to local file to which service output should be written.
