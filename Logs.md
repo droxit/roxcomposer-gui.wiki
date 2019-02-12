@@ -7,7 +7,7 @@ Logs are pulled from the ROXconnector and saved to an internal database. Per def
 
 There are different types of logs: **Message logs** and **Service logs**. Message logs contain information about messages that were sent to a pipeline, with the following parameters:
 
-* Message ID
-* Service - the service the message is currently at
-* Level - message Level
-* Time - the time at which the log was made
+* Internal message ID.
+* Service - the service the message is currently at.
+* Level - message level.
+* Time - the time at which the log was made.
