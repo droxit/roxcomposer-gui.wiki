@@ -11,10 +11,12 @@ For this tutorial, the delay service has been selected:
 
 Here you can **start** the service on the ROXcomposer, **watch** it to enable **logging** or **edit its parameters**.
 
-To edit the parameters of a service simply click on them, make your changes and then press the save button in the lower right corner.
+To **edit the parameters** of a service simply click on them, make your changes and then press the save button in the lower right corner.
 
 
 ![edit service parameters](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/edit_service_detail.png?raw=true)
+
+To **add custom parameters** or delete them use the plus and minus buttons.
 
 ### 2 - Create new service
 
