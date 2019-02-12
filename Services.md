@@ -1,5 +1,6 @@
 This page explains how to edit and create services on the **Services** page.
 
+
 ## 1 - Edit service
 
 For this tutorial, the delay service has been selected:
@@ -39,5 +40,8 @@ Optional fields:
 
 ## 3 - Good to know
 
+The service name is its unique identifier. Using an existing name will overwrite that service.
+
 The default folder to store services is `/path/to/project/roxgui/services`.
 If you want to change, it adjust the path in the config.ini file's "ServiceDir" tag.
+
