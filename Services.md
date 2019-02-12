@@ -16,7 +16,7 @@ To **edit the parameters** of a service simply click on them, make your changes 
 
 ![edit service parameters](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/edit_service_detail.png?raw=true)
 
-Be careful with `"` characters inside string parameters, as this is not json readable -- use `'` instead.
+Be careful with `"` characters inside string parameters, as this is not json readable - use `'` instead.
 
 To **add custom parameters** or delete them use the plus and minus buttons.
 
