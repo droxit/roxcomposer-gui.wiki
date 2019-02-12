@@ -11,3 +11,5 @@ There are different types of logs: **Message logs** and **Service logs**. Messag
 * Service - the service the message is currently at.
 * Level - message level.
 * Time - the time at which the log was made.
+
+Service logs are sent by the ROXcomposer when services are being watched and contain information about the service's activity, e.g. when a message was received or dispached by that service.
