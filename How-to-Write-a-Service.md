@@ -68,24 +68,24 @@ The `on_message` method might look like this:
         self.logger.info("received message: {} ".format(msg))
 
         try:
-            dispach_msg = json.loads(msg) # create a json object from the message string
-            document = dispach_msg["document"] # read the document that should be labelled
-            dispach_msg["labels"] = []
+            dispatch_msg = json.loads(msg) # create a json object from the message string
+            document = dispatch_msg["document"] # read the document that should be labelled
+            dispatch_msg["labels"] = []
             
             # check all labels, if any term matches: label the document 
             for item in label_data: 
                 term = label_data[item]["term"]
                 label = label_data[item]["label"]
                 if term in document:
-                    dispach_msg["labels"].append(label)
+                    dispatch_msg["labels"].append(label)
 
-            dispach_msg = json.dumps(dispach_msg) # convert back to string
+            dispatch_msg = json.dumps(dispatch_msg) # convert back to string
 
         except json.decoder.JSONDecodeError:
             self.logger.error("could not read incoming message as json: {}".format(msg))
 
-        self.logger.info("dispatching message: {}".format(dispach_msg))
-        return self.dispatch(dispach_msg)
+        self.logger.info("dispatching message: {}".format(dispatch_msg))
+        return self.dispatch(dispatch_msg)
 ```
 
 Now, we have labelled the document with appropriate topics (hopefully) and have provided some logs to track the message status and document potential errors.
