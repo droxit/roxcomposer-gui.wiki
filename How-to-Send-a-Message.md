@@ -25,7 +25,17 @@ Now let's send the message "I like tomatoes" and see what happens with it in our
 
 ### Monitoring
 
-To observe what happens with information inside a service we have **logging**. The labelizer produces logs at two points in the pipeline: once when the message is received, to state what the message was, and once at dispatch to show what happened to the message. You could of course log any number of intermittent steps.
+To observe what happens with information inside a service we have **logging**. The labelizer produces logs at two points in the pipeline: once when the message is received, to state what the message was, and once at dispatch to show what happened to the message:
+
+```python
+self.logger.info("received message: {} ".format(msg))
+```
+and
+```python
+self.logger.info("dispatching message: {}".format(dispach_msg))
+```
+
+You could of course log any number of intermittent steps.
 
 To view these logs, navigate to the logs page:
 
@@ -38,6 +48,12 @@ Now we can observe what happened to the message: it receives the labels "fruit" 
 
 Lastly, you can see the status of a message in the messages page. Each message will have its own card here indicating whether it is being processed, has already been finalized or exited with an error.
 
-![logs](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/how_to_send_a_message-messages.png)
+![message status](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/how_to_send_a_message-messages.png)
+
+With this you can observe at which point in the pipeline the processing is currently happening or if your message has been lost in limbo because the last service it visited failed to process it correctly. You can also see how long the processing took so far and when the message was sent originally.
+
+To view this additional information simply click on the message card and an information window will unfold beneath it:
+
+![message status](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/how_to_send_a_message-messages2.png)
 
 
