@@ -17,7 +17,9 @@ class YourService(base_service.BaseService):
 
 ```
 
-In `on_message()` you can define what happens with the information you receive, and then dispatch the message for further processing to the next service in the pipeline.
+Note the `params` parameter which is used to initialize the service. This is a dictionary containing important parameters such as the port and ip on which the service should run. You can easily set these parameters in the GUI. For more information on this see [How to use a service]().
+
+In `on_message()` you can define what happens with the information you receive, and then dispatch the message for further processing to the next service in the pipeline. The parameter `msg` is simply a string that could contain anything you like.
 
 
 ### Let's Write a Labelizer!
