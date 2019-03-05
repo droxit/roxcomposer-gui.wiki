@@ -14,7 +14,8 @@ Now, because we implemented the labelizer ourselves we know that it expects the 
 }
 ```
 
-This is not a restriction that applies to every service, keep in mind that the message could be any string. If you are handling large amount of data the message might be a filepath to the file that should be processed, or a url to a webpage.
+This is not a restriction that applies to every service, keep in mind that the message could be any string. \
+If you are handling large amount of data the message might be a filepath to the file that should be processed, or a url to a webpage. \
 You can get creative in how your pipeline communicates - you can even interrupt the native message handling by calling the ... function and implementing it yourself  **!!!Sebastian fragen!!!**.
 
 Now let's send the message "I like tomatoes" and see what happens with it in our labelizer
@@ -23,7 +24,8 @@ Now let's send the message "I like tomatoes" and see what happens with it in our
 
 ### Monitoring
 
-To observe what happens with information inside a service we have **logging**. The labelizer produces logs at two points in the pipeline: once when the message is received, to state what the message was, and once at dispatch to show what happened to the message:
+To observe what happens with information inside a service we have **logging**. \
+The labelizer produces logs at two points in the pipeline: once when the message is received, to state what the message was, and once at dispatch to show what happened to the message:
 
 ```python
 self.logger.info("received message: {} ".format(msg))
@@ -55,3 +57,7 @@ To view this additional information simply click on the message card and an info
 ![message status](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/how_to_send_a_message-messages2.png)
 
 
+### Further Information
+
+Congratulations! You have completed the tutorial on how to use the ROXcomposer and wrote your first service! \
+See [How to Contribute]() if you would like to add functionality or report a bug. 
