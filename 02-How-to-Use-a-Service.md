@@ -12,7 +12,8 @@ You can simply use the **absolute path** to `labelizer.py`, too.
 
 When the ROXcomposer finds `labelizer.py` it will also want a json file (`labelizer.json`) with the services' parameters. The parameters contain information on where the service runs, its unique name and (possibly) logging information. 
 
-To run the labelizer you must first create a `json` file containing these parameters and add it to the roxcomposers' services folder. If you are using the GUI it will create this json for you (see [Adding the Parameters in the GUI](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui)).
+To run the labelizer you must first create a `json` file containing these parameters and add it to the roxcomposers' services folder. \
+If you are using the GUI it will create this json for you (see [Adding the Parameters in the GUI](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui)).
 
 `labelizer.json`:
 ```json
@@ -29,7 +30,12 @@ To run the labelizer you must first create a `json` file containing these parame
 
 The `classpath` can also be replaced with `path` and its value should be the absolute path to the python script. 
 
-Depending on whether you want to use the cli or the GUI you will have to store this parameter file in a different directory.
+Intuitively, the `port` and `ip` keys specify port and IP address on which the service should be started, i.e. `http://127.0.0.1:4010` in this case. \
+The `name` parameter contains a corresponding service name. \
+Using a `logging` parameter, you are able to define how logs should be handled. For example a subparameter `filename` will tell the ROXcomposer where to write the log to, and `level` indicates at which severity level the log should be written.
+
+If you are using the cli store this in the `/services/` folder of your roxcomposer directory. \
+If you are using the GUI it will be stored in the `/services/` directory of the GUI.
 
 ### Adding the Parameters in the GUI
 
@@ -41,25 +47,7 @@ And change the parameters to this:
 
 ![labelizer parameters](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/How_to_write_a_service-labelizer.png)
 
-And save the changes.
+And save the changes. \
+This file will be saved in the GUI folder as `/services/labelizer.json`.
 
 Now you can start the labelizer and follow the [How to Build a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline) tutorial.
-
-
-/// old
-
-Let's have a look on the `params` dictionary of a simple service.
-
-```python3
-params = {
-    "ip": "127.0.0.1",
-    "port": 4010,
-    "name": "labelizer",
-    "logging": {
-        "filename": "pipeline.log",
-        "level": "DEBUG"
-    }
-}
-```
-
-Intuitively, the `port` and `ip` keys specify port and IP address on which the service should be started, i.e. `http://127.0.0.1:4010` in this case. The `name` parameter contains a corresponding service name. Using a `logging` parameter, you are able to define how logs should be handled. In this case, all logs with severity level "DEBUG" are written to a "pipeline.log" file in project's main folder.
