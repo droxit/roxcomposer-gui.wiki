@@ -48,7 +48,7 @@ class Labelizer(base_service.BaseService):
             self.filepath = params['filepath']
 ```
 
-Nice! Now the Labelizer will have some default parameters if the user does not provide them. If you are working with the GUI, however, this will not be necessary because each service is retrieved locally from corresponding "service_name.json" file containing this parameters. See [Create a Service](https://github.com/droxit/ROXcomposer-gui/wiki/Services#2---create-new-service)) for details. Note that the Labelizer uses has a `filepath` parameter indicating the file where our labels and their associated words are stored.
+Nice! Now the Labelizer will have some default parameters if the user does not provide them. If you are working with the GUI, however, this will not be necessary because each service is retrieved locally from corresponding `service_name.json` file containing this parameters. See [Create a Service](https://github.com/droxit/ROXcomposer-gui/wiki/Services#2---create-new-service)) for details. Note that the Labelizer uses has a `filepath` parameter indicating the file where our labels and their associated words are stored.
 
 ### Message handling
 
