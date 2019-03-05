@@ -22,7 +22,7 @@ In `on_message()` you can define what happens with the information you receive, 
 
 ### Let's Write a Labelizer!
 
-Now, let's write our Labelizer service, which labels an incoming message (we assume it is a JSON-formatted string that contains the parameter `document`). 
+Now, let's write our Labelizer service, which labels an incoming message. For this example, we assume it is a JSON-formatted string that contains the parameter `document`. Note however, that the message is simply a string and can have any structure you would prefer.  
 
 First, it is nice to set some default parameters if none were provided. Parameters include the name (which is a unique identifier), the ip and port on which the service will be running, and some logging information like the file the log should be written to, and the logging level at which logs should be written to the file.
 
