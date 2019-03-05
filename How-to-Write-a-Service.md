@@ -1,10 +1,8 @@
-This tutorial will teach you how to write your own services - it's very simple!
-
-In this tutorial we will implement a service that receives a document and labels it with a topic (e.g. "I like tomatoes" might receive the labels "fruit" and "red"). 
+This tutorial will teach you how to write your own service. We will implement a labelizer that receives documents and labels it with its topic (e.g. "I like tomatoes" might receive the labels "fruit" and "red"). 
 
 ### BaseService
 
-To begin with, each service derives from the `BaseService` and must implement the `on_message` Method:
+To begin with, each service derives from `BaseService` class and needs to implement the `on_message` method.
 
 ```python3
 from roxcomposer import base_service
