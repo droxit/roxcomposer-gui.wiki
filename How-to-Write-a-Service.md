@@ -102,13 +102,11 @@ Here is the `get_label_data` function that the `on_message` function uses:
             self.logger.error("could not find file {}".format(self.filepath))
 ```
 
-### Add to Library
+### Add to library
 
-The last step is to add our Labelizer to the python ROXcomposer library (`python/site-packages/roxcomposer/tests/classes`) so that the ROXcomposer can find it.
+The last step is to add the Labelizer code to the ROXcomposer library so that Python is able to find it. Use `pip3 show roxcomposer` to find the directory in which your operating system stores additional Python libraries.
 
-
-### Full Code
-
+### Full code
 
 ```python3
 import json
