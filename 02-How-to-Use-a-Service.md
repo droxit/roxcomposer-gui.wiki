@@ -12,7 +12,7 @@ You can simply use the **absolute path** to your file, too.
 
 When the ROXcomposer finds your python script it will also want a json file with the services' parameters. The parameters contain information on where the service runs, its unique name and (possibly) logging information. 
 
-To run the labelizer you must first create a `json` file containing these parameters and add it to the roxcomposers' services folder. If you are using the GUI it will create this json for you (see [Adding the Parameters in the GUI]().
+To run the labelizer you must first create a `json` file containing these parameters and add it to the roxcomposers' services folder. If you are using the GUI it will create this json for you (see [Adding the Parameters in the GUI](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui)).
 
 ```json
 {
