@@ -121,7 +121,7 @@ As you can see this function uses a filepath to load the list of labels. The jso
 }
 ```
 
-To test the labelizer save this json file and provide its filepath as a `filepath` parameter in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Use-a-Service)
+To test the labelizer save this json file and provide its filepath as a `filepath` parameter in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Use-a-Service).
 
 ### Add in ROXcomposer
 
