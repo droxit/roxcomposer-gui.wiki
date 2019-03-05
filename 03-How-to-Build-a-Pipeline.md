@@ -1,4 +1,4 @@
-After following the [How to Use a Service]() tutorial and connecting your service to the ROXcomposer you can learn here how to build a pipeline with it.
+After following the [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service) tutorial and connecting your service to the ROXcomposer you can learn here how to build a pipeline with it.
 
 First, make sure that the services you want in your pipe are running and then navigate to the pipelines page.
 
