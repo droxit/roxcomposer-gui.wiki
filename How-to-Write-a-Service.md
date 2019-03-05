@@ -17,19 +17,18 @@ class YourService(base_service.BaseService):
 
 ```
 
-The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached. You can easily set this parameters using the GUI. See [How to Use a Service]() for details.
+The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached and can be extended with other settings, e.g. concerning logging. You can easily set this parameters using the GUI. See [How to Use a Service]() for details.
 
 With the `on_message()` function, you are able to define what should happen to a received message before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains its unique identifier. 
 
 ### Let's Write a Labelizer!
 
-Now, let's write our Labelizer service, which labels an incoming message. For this example, we assume it is a JSON-formatted string that contains the parameter `document`. Note however, that the message is simply a string and can have any structure you would prefer.  
+Now, let's write a service labelling incoming messages. For this example, we assume a message to be a JSON-formatted string containing a `document` key. Note that in general a message can have any structure you prefer.
 
-First, it is nice to set some default parameters if none were provided. Parameters include the name (which is a unique identifier), the ip and port on which the service will be running, and some logging information like the file the log should be written to, and the logging level at which logs should be written to the file.
+First, we set some default parameters if none were provided. In this case, we set `port` and `ip` address as well as a unique name, corresponding logging information and an output file path.
 
 ```python3
 from roxcomposer import base_service
-
 
 class Labelizer(base_service.BaseService):
     def __init__(self, params=None):
@@ -47,9 +46,6 @@ class Labelizer(base_service.BaseService):
         super().__init__(params)
         if 'filepath' in params:
             self.filepath = params['filepath']
-
-    def on_message(self, msg, msg_id):
-        pass
 ```
 
 Nice, now the Labelizer will have some default parameters to fall back to, if the user fails to provide them!
