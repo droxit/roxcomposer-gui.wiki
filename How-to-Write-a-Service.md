@@ -2,7 +2,7 @@ This tutorial will teach you how to write your own service. We will implement a 
 
 ### BaseService
 
-To begin with, each service derives from `BaseService` class and needs to implement the `on_message` method.
+To begin with, each service derives from `BaseService` and needs to implement the `on_message` method.
 
 ```python3
 from roxcomposer import base_service
