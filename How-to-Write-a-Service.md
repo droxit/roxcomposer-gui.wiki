@@ -17,9 +17,9 @@ class YourService(base_service.BaseService):
 
 ```
 
-The `params` parameter is important to initialize the service with its proper settings. It is a dictionary containing all necessary arguments such as IP address and port on which the service should run. You can easily set this parameters using the GUI. See [How to Use a Service]() for details.
+The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached. You can easily set this parameters using the GUI. See [How to Use a Service]() for details.
 
-The `on_message()` function defines what happens with a message you receive before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains an unique identifier of current message. 
+With the `on_message()` function, you are able to define what should happen to a received message before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains its unique identifier. 
 
 ### Let's Write a Labelizer!
 
