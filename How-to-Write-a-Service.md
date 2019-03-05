@@ -102,6 +102,27 @@ Here is the `get_label_data` function that the `on_message` function uses:
             self.logger.error("could not find file {}".format(self.filepath))
 ```
 
+The json file containing the labeled words might look like this:
+
+```json
+{
+ "item1": {
+     "term": "tomato",
+     "label": "fruit"
+ },
+ "item2": {
+     "term": "cucumber",
+     "label": "vegetable"
+ },
+ "item3": {
+     "term": "tomato",
+     "label":"red"
+ }
+}
+```
+
+To test the labelizer save this json file and provide its filepath as a `filepath` parameter in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Use-a-Service)
+
 ### Add in ROXcomposer
 
 To learn how to connect your service to the ROXcomposer read the [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Use-a-Service) tutorial.
