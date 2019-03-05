@@ -102,7 +102,7 @@ Here is the `get_label_data` function that the `on_message` function uses:
             self.logger.error("could not find file {}".format(self.filepath))
 ```
 
-The json file containing the labeled words might look like this:
+As you can see this function uses a filepath to load the list of labels. The json file containing the labeled words might look like this:
 
 ```json
 {
