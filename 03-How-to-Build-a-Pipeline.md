@@ -38,4 +38,4 @@ Clicking the 'x' button will remove the service from the pipeline.
 
 ### Using the Pipeline
 
-The pipeline is now ready for processing - let's annotate some text! Learn [How to Send a Message](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Send-a-Message) next.
+The pipeline is now ready for processing - let's annotate some text! Learn [How to Send a Message](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message) next.
