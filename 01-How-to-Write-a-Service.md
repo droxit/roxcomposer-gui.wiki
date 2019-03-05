@@ -129,6 +129,7 @@ To learn how to connect your service to the ROXcomposer read the [How to Use a S
 
 ### Full code
 
+`labelizer.py`:
 ```python3
 import json
 from roxcomposer import base_service
@@ -190,4 +191,22 @@ class Labelizer(base_service.BaseService):
                 return label_data
         except FileNotFoundError:
             self.logger.error("could not find file {}".format(self.filepath))
+```
+
+`labeled_words.json`:
+```json
+{
+ "item1": {
+     "term": "tomato",
+     "label": "fruit"
+ },
+ "item2": {
+     "term": "cucumber",
+     "label": "vegetable"
+ },
+ "item3": {
+     "term": "tomato",
+     "label":"red"
+ }
+}
 ```
