@@ -25,7 +25,7 @@ With the `on_message()` function, you are able to define what should happen to a
 
 Now, let's write a service labelling incoming messages. For this example, we assume a message to be a JSON-formatted string containing a `document` key. Note that in general a message can have any structure you prefer.
 
-First, we set some default parameters if none were provided. In this case, we set `port` and `ip` address as well as a unique name, corresponding logging information and an output file path.
+As a first step, we set some default parameters if none were provided. In this case, we set `port` and `ip` address as well as a unique name, corresponding logging information and an input file path.
 
 ```python3
 from roxcomposer import base_service
@@ -48,21 +48,18 @@ class Labelizer(base_service.BaseService):
             self.filepath = params['filepath']
 ```
 
-Nice, now the Labelizer will have some default parameters to fall back to, if the user fails to provide them!
-If you are working with the GUI, however, this will not be necessary as the services are retrieved locally from the "service JSONs" that contain these parameters. Upon creation of a new service you will have to add such a json in the GUI ([Create a service](https://github.com/droxit/ROXcomposer-gui/wiki/Services#2---create-new-service)) and provide these parameters.
+Nice! Now the Labelizer will have some default parameters if the user does not provide them. If you are working with the GUI, however, this will not be necessary because each service is retrieved locally from corresponding "service_name.json" file containing this parameters. See [Create a Service](https://github.com/droxit/ROXcomposer-gui/wiki/Services#2---create-new-service)) for details. Note that the Labelizer uses has a `filepath` parameter indicating the file where our labels and their associated words are stored.
 
-Also note that the Labelizer has a filepath parameter that leads to the file where our labels and their associated words are listed.
+### Message handling
 
-### Message Handling
-
-Of course we need to do something with the message we receive. Here, we assume that the message has the following structure (but it could be a string containing anything):
-```
+Of course we need to do something with the messages we receive. Here, we assume that the message has the following structure:
+```python3
 {
     "document": "I like tomatoes"
 }
 ```
 
-Then, the `on_message` method might look like this:
+The `on_message` method might look like this:
 
 ```python3
     def on_message(self, msg, msg_id):
@@ -72,7 +69,7 @@ Then, the `on_message` method might look like this:
 
         try:
             dispach_msg = json.loads(msg) # create a json object from the message string
-            document = dispach_msg["document"] # read the document that should be labeled
+            document = dispach_msg["document"] # read the document that should be labelled
             dispach_msg["labels"] = []
             
             # check all labels, if any term matches: label the document 
@@ -91,10 +88,9 @@ Then, the `on_message` method might look like this:
         return self.dispatch(dispach_msg)
 ```
 
-Now we have labeled the document with appropriate topics (hopefully) and have provided some logs in case something goes wrong, to see what the received message looks like, and to see how the document was labeled.
+Now, we have labelled the document with appropriate topics (hopefully) and have provided some logs to track the message status and document potential errors.
 
 Here is the `get_label_data` function that the `on_message` function uses:
-
 ```python3
     def get_label_data(self):
         try:
