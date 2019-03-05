@@ -1,4 +1,4 @@
-Now that you have learned [How to Write a Service](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Write-a-Service) you will want to actually be able to use it with the ROXcomposer. For that, the service must first be found by the ROXcomposer and you will have to provide the connection parameters.
+Now that you have learned [How to Write a Service](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service) you will want to actually be able to use it with the ROXcomposer. For that, the service must first be found by the ROXcomposer and you will have to provide the connection parameters.
 
 ### Finding the Service
 
@@ -42,7 +42,7 @@ And change the parameters to this:
 
 And save the changes.
 
-Now you can start the labelizer and follow the [How to Build a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Build-a-Pipeline) tutorial.
+Now you can start the labelizer and follow the [How to Build a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline) tutorial.
 
 
 /// old
