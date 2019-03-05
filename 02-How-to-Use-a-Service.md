@@ -1,4 +1,5 @@
-Now that you have learned [How to Write a Service](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service) you will want to actually be able to use it with the ROXcomposer. For that, the service must first be found by the ROXcomposer and you will have to provide the connection parameters.
+Now that you have learned [How to Write a Service](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service) you will want to actually be able to use it with the ROXcomposer. \
+For that, the service must first be found by the ROXcomposer and you will have to provide the connection parameters.
 
 ### Starting the Service - Parameters
 
