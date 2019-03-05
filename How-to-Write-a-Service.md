@@ -58,7 +58,7 @@ Also note that the Labelizer has a filepath parameter that leads to the file whe
 
 ### Message Handling
 
-Of course we need to do something with the message we receive. Here, we assume that the message has the following structure:
+Of course we need to do something with the message we receive. Here, we assume that the message has the following structure (but it could be a string containing anything):
 ```
 {
     "document": "I like tomatoes"
