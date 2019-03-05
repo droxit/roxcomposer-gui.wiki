@@ -1,4 +1,4 @@
-This tutorial will teach you how to write your own service. We will implement a labelizer that receives documents and labels it with its topic (e.g. "I like tomatoes" might receive the labels "fruit" and "red"). 
+This tutorial will teach you how to write your own service. We will implement a labelizer that receives documents and labels it with a topic (e.g. "I like tomatoes" might receive the labels "fruit" and "red"). 
 
 ### BaseService
 
