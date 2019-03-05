@@ -1,10 +1,8 @@
-Once you have a pipeline ready for processing, you will want to actually send data and see what happens to it.
+Once you have a pipeline ready for processing after [Building the Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline), you will want to actually send data and see what happens to it.
 
 ### Where to Send
 
 To send information to your pipeline navigate to the pipeline.
-
-We continue our example labelizer pipeline from the [How to Write a Service](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Write-a-Service) tutorial.
 
 ![your finished pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/How_to_send_a_message-open_pipeline.png)
 
