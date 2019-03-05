@@ -1,3 +1,9 @@
+### Add to library
+
+The last step is to add the Labelizer code to the ROXcomposer library so that Python is able to find it. Use `pip3 show roxcomposer` to find the directory in which your operating system stores additional Python libraries.
+
+### Parameters
+
 Let's have a look on the `params` dictionary of a simple service.
 
 ```python3
