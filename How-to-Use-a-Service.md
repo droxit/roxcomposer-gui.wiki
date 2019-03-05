@@ -12,4 +12,4 @@ params = {
 }
 ```
 
-The `ip` and `port` keys specify port and IP address on which the service should be run, i.e. "http://127.0.0.1:4010" in this case. The `name` parameter contains a corresponding service name. Using the `logging` parameters, you are able to define how logs should be handled. In this case, all logs with severity level "DEBUG" are written to a "pipeline.log" file.
+The `ip` and `port` keys specify port and IP address on which the service should be run, i.e. http://127.0.0.1:4010 in this case. The `name` parameter contains a corresponding service name. Using the `logging` parameters, you are able to define how logs should be handled. In this case, all logs with severity level "DEBUG" are written to a "pipeline.log" file in project's main folder.
