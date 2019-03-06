@@ -2,7 +2,7 @@ This tutorial will teach you how to write your own service. We will implement a 
 
 ### BaseService
 
-To begin with, each service derives from `BaseService` and needs to implement the `on_message` method.
+To begin with, each service derives from `BaseService` and needs to implement the `on_message` method. The service must also be instantiated when the script is called.
 
 ```python3
 from roxcomposer import base_service
@@ -14,6 +14,14 @@ class YourService(base_service.BaseService):
 
     def on_message(self, msg, msg_id):
         return self.dispatch(msg)
+
+
+if __name__ == '__main__':
+    kwargs = None
+    if len(sys.argv) > 1:
+        kwargs = json.loads(sys.argv[1])
+
+    service = YourService(kwargs)
 
 ```
 
@@ -46,6 +54,14 @@ class Labelizer(base_service.BaseService):
         super().__init__(params)
         if 'filepath' in params:
             self.filepath = params['filepath']
+
+
+if __name__ == '__main__':
+    kwargs = None
+    if len(sys.argv) > 1:
+        kwargs = json.loads(sys.argv[1])
+
+    service = Labelizer(kwargs)
 ```
 
 Nice! Now the Labelizer will have some default parameters if the user does not provide them. If you are working with the GUI, however, this will not be necessary because each service is retrieved locally from corresponding `service_name.json` file containing this parameters. See [Create a Service](https://github.com/droxit/ROXcomposer-gui/wiki/Services#2---create-new-service)) for details. Note that the Labelizer uses a `filepath` parameter indicating the file where our labels and their associated words are stored.
@@ -191,6 +207,14 @@ class Labelizer(base_service.BaseService):
                 return label_data
         except FileNotFoundError:
             self.logger.error("could not find file {}".format(self.filepath))
+
+if __name__ == '__main__':
+    kwargs = None
+    if len(sys.argv) > 1:
+        kwargs = json.loads(sys.argv[1])
+
+    service = Labelizer(kwargs)
+
 ```
 
 `labeled_words.json`:
