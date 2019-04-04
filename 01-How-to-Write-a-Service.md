@@ -12,7 +12,7 @@ class YourService(base_service.BaseService):
     def __init__(self, params=None):
         super().__init__(params)
 
-    def on_message(self, msg, msg_id):
+    def on_message(self, msg, msg_id, parameters=None):
         return self.dispatch(msg)
 
 
@@ -27,13 +27,13 @@ if __name__ == '__main__':
 
 The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached and can be extended with other settings, e.g. concerning logging. You can easily set this parameters using the GUI. See [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui) for details.
 
-With the `on_message()` function, you are able to define what should happen to a received message before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains its unique identifier. 
+With the `on_message()` function, you are able to define what should happen to a received message before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains its unique identifier. You can also provide the service with `parameters`, which is simply a list of strings - so your parameters could be anything. These parameters are specific to the pipeline and are provided when the pipeline is created. They can be useful when the use of your service depends on the pipeline it is used in (e.g. a service that stores data in different ElasticSearch indices).
 
 ### Let's Write a Labelizer!
 
 Now, let's write a service labelling incoming messages. For this example, we assume a message to be a JSON-formatted string containing a `document` key. Note that in general a message can have any structure you prefer.
 
-As a first step, we set some default parameters if none were provided. In this case, we set `port` and `ip` address as well as a unique name, corresponding logging information and an input file path.
+As a first step, let's define the Labelizer and an essential parameter `filepath`. This `filepath` parameter indicates the file where our labels and their associated words are stored.
 
 ```python3
 from roxcomposer import base_service
@@ -41,16 +41,6 @@ from roxcomposer import base_service
 class Labelizer(base_service.BaseService):
     def __init__(self, params=None):
         self.filepath = "labeled_words.json"
-        if params is None:
-            params = {
-                "ip": "127.0.0.1",
-                "port": 4010,
-                "name": "labelizer",
-                "logging": {
-                    "filename": "pipeline.log",
-                    "level": "DEBUG"
-                }
-            }
         super().__init__(params)
         if 'filepath' in params:
             self.filepath = params['filepath']
@@ -64,8 +54,6 @@ if __name__ == '__main__':
     service = Labelizer(kwargs)
 ```
 
-Nice! Now the Labelizer will have some default parameters if the user does not provide them. If you are working with the GUI, however, this will not be necessary because each service is retrieved locally from corresponding `service_name.json` file containing this parameters. See [Create a Service](https://github.com/droxit/ROXcomposer-gui/wiki/Services#2---create-new-service)) for details. Note that the Labelizer uses a `filepath` parameter indicating the file where our labels and their associated words are stored.
-
 ### Message handling
 
 Of course we need to do something with the messages we receive. Here, we assume that the message has the following structure:
@@ -78,7 +66,7 @@ Of course we need to do something with the messages we receive. Here, we assume 
 The `on_message` method might look like this:
 
 ```python3
-    def on_message(self, msg, msg_id):
+    def on_message(self, msg, msg_id, parameters=None):
         label_data = self.get_label_data() # get the labels and their associated terms
         dispatch_msg = msg
         self.logger.info("received message: {} ".format(msg))
@@ -154,16 +142,6 @@ from roxcomposer import base_service
 class Labelizer(base_service.BaseService):
     def __init__(self, params=None):
         self.filepath = "labeled_words.json"
-        if params is None:
-            params = {
-                "ip": "127.0.0.1",
-                "port": 4010,
-                "name": "labelizer",
-                "logging": {
-                    "filename": "pipeline.log",
-                    "level": "DEBUG"
-                }
-            }
         super().__init__(params)
         if 'filepath' in params:
             self.filepath = params['filepath']
@@ -171,7 +149,7 @@ class Labelizer(base_service.BaseService):
         self.msg = ''
         self.listen()
 
-    def on_message(self, msg, msg_id):
+    def on_message(self, msg, msg_id, parameters=None):
         self.msg = msg
         self.logger.info("received message: {} ".format(msg))
 
