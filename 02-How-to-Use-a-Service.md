@@ -7,7 +7,7 @@ So far, you have the files `labelizer.py` (the service script) and `labeled_word
 To start the service on the ROXcomposer you must provide a **json file** (`labelizer.json`) with the services' **parameters**. The parameters contain information on where the service runs, its unique name and optional logging information. 
 
 If you are using the GUI it will create this json for you (see [Adding the Parameters in the GUI](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui)). \
-If you are using the cli create this json file and add it to the `\services\` directory of your ROXcomposer:
+If you are using the cli create this json file and add it to the `/services/` directory of your ROXcomposer:
 
 `labelizer.json`:
 ```json
