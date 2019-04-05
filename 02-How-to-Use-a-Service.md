@@ -56,4 +56,9 @@ And change the parameters to this:
 And save the changes. \
 This file will be saved in the GUI folder as `/services/labelizer.json`.
 
+
+### Path vs. Classpath
+---------------------
+
+
 Now you can start the labelizer and follow the [How to Build a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline) tutorial.
