@@ -136,6 +136,7 @@ To learn how to connect your service to the ROXcomposer read the [How to Use a S
 `labelizer.py`:
 ```python3
 import json
+import sys
 from roxcomposer import base_service
 
 
