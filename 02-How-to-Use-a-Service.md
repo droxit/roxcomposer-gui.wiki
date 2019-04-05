@@ -32,7 +32,7 @@ Here is an example with the logging parameters:
 ```json
 {
     "ip": "127.0.0.1",
-    "port": 4007,
+    "port": 4010,
     "name": "labelizer",
     "logging": {
          "filename": "pipeline.log",
