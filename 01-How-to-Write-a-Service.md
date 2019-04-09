@@ -22,6 +22,7 @@ if __name__ == '__main__':
         kwargs = json.loads(sys.argv[1])
 
     service = YourService(kwargs)
+    service.listen()
 
 ```
 
@@ -52,6 +53,7 @@ if __name__ == '__main__':
         kwargs = json.loads(sys.argv[1])
 
     service = Labelizer(kwargs)
+    service.listen()
 ```
 
 ### Message handling
@@ -148,7 +150,6 @@ class Labelizer(base_service.BaseService):
             self.filepath = params['filepath']
 
         self.msg = ''
-        self.listen()
 
     def on_message(self, msg, msg_id, parameters=None):
         self.msg = msg
@@ -193,6 +194,7 @@ if __name__ == '__main__':
         kwargs = json.loads(sys.argv[1])
 
     service = Labelizer(kwargs)
+    service.listen()
 
 ```
 
