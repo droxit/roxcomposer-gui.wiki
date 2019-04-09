@@ -30,6 +30,9 @@ The constructor's `params` object is important to initialize the service with it
 
 With the `on_message()` function, you are able to define what should happen to a received message before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains its unique identifier. You can also provide the service with `parameters`, which is simply a list of strings - so your parameters could be anything. These parameters are specific to the pipeline and are provided when the pipeline is created. They can be useful when the use of your service depends on the pipeline it is used in (e.g. a service that stores data in different ElasticSearch indices).
 
+After calling `listen` the service will listen on the provided network address and upon receiving a message the message's payload will be fed into the `on_message` function.
+
+
 ### Let's Write a Labelizer!
 
 Now, let's write a service labelling incoming messages. For this example, we assume a message to be a JSON-formatted string containing a `document` key. Note that in general a message can have any structure you prefer.
