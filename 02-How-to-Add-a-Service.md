@@ -134,5 +134,31 @@ Now you can start your server by clicking the run-button.\
 ### Path vs. Classpath
 ---------------------
 
+There are two ways for your services to be found by the composer:
+you can either provide the full absolute path to the python file in your parameters JSON file, or a classpath.
 
-Now you can start the labelizer and follow the [How to Build a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline) tutorial.
+#### Path
+
+```
+path: "absolute/path/to/service.py"
+```
+
+This is nice if you only develop a single service that is for your personal use. However, you might want to create a whole package with your custom services that you want to share with other users. Then, providing a classpath will be a lot more convenient.
+
+#### Classpath
+
+To make your package available as a python packe run the following lines in the location of your code:
+
+```
+make python-package
+make install
+```
+
+Now you will be able to reference your service class in the parameters JSON file as follows:
+
+```
+classpath: "your_package.service.ServiceClassName"
+```
+
+#### Actually Using the Service
+Now your labelizer is running on the ROXcomposer, the next step would be to follow the [How to Build a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline) tutorial to make a pipeline with our labelizer so that we can send and label some data.
