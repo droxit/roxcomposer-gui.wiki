@@ -108,9 +108,9 @@ The `on_message` method might look like this:
         return self.dispatch(dispatch_msg)
 ```
 
-Now, we have labelled the document with appropriate topics (hopefully) and have provided some logs to track the message status and document potential errors.
+Now, we have labelled the document with appropriate topics (hopefully) and have provided some logs to track the message status and document potential errors. You may choose not to catch exceptions - however, this will cause all pipelines that contain your service to become inactive in case the service encounters an exception and crashes. The ROXcomposer itself should stay unaffected, and you will see a log message telling you why your service crashed - in some cases, rendering all pipelines that contain this service inactive might be a desired outcome. 
 
-Here is the `get_label_data` function that the `on_message` function uses:
+Here is the `get_label_data` function that is used in `on_message`:
 ```python3
     def get_label_data(self):
         try:
@@ -141,7 +141,7 @@ As you can see this function uses a filepath to load the list of labels. The jso
 }
 ```
 
-To test the labelizer save this json file and provide its filepath as a `filepath` parameter in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service).
+To test the labelizer save this json file and provide its filepath as a `filepath` parameter when you register the service on the ROXcomposer in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service).
 
 ## Add in ROXcomposer
 
