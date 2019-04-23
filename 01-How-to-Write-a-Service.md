@@ -1,6 +1,6 @@
 This tutorial will teach you how to write your own service. We will implement a labelizer that receives documents and labels it with a topic (e.g. "I like tomatoes" might receive the labels "fruit" and "red"). 
 
-### BaseService
+## BaseService
 
 To begin with, each service derives from `BaseService` and needs to implement the `on_message` method. The service must also be instantiated when the script is called.
 
@@ -26,14 +26,25 @@ if __name__ == '__main__':
 
 ```
 
-The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached and can be extended with other settings, e.g. concerning logging. You can easily set this parameters using the GUI. See [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui) for details.
+### Service parameters
 
-With the `on_message()` function, you are able to define what should happen to a received message before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains its unique identifier. You can also provide the service with `parameters`, which is simply a list of strings - so your parameters could be anything. These parameters are specific to the pipeline and are provided when the pipeline is created. They can be useful when the use of your service depends on the pipeline it is used in (e.g. a service that stores data in different ElasticSearch indices).
+The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached and can be extended with other settings, e.g. concerning logging. You can easily set these parameters using the GUI. See [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui) for details.
+
+### Getting and Dispatching Information
+
+With the `on_message()` function, you are able to define what should happen to a received message before dispatching it to the following services in the pipeline. The `msg` parameter is simply a string containing any information you like, whereas `msg_id` contains its unique identifier. \
+You can also provide `parameters`, which are specific to the pipeline. When you create your pipeline you might want to use a service in a specific manner, e.g. a service that stores data to an SQL database - you might want to store the data in different tables depending on the use-case. Then you can use `parameters`, which is simply a list of strings, to pass the information where the data should be stored, e.g:
+
+```parameters=["table=test_table"]```.
+
+Note that because the parameters are simple strings you can format them in any way, because you choose how to parse them in your service. 
+
+### Instantiating the Service
 
 After calling `listen` the service will listen on the provided network address and upon receiving a message the message's payload will be fed into the `on_message` function.
 
 
-### Let's Write a Labelizer!
+## Let's Write a Labelizer!
 
 Now, let's write a service labelling incoming messages. For this example, we assume a message to be a JSON-formatted string containing a `document` key. Note that in general a message can have any structure you prefer.
 
@@ -59,7 +70,7 @@ if __name__ == '__main__':
     service.listen()
 ```
 
-### Message handling
+## Message handling
 
 Of course we need to do something with the messages we receive. Here, we assume that the message has the following structure:
 ```python3
@@ -132,11 +143,11 @@ As you can see this function uses a filepath to load the list of labels. The jso
 
 To test the labelizer save this json file and provide its filepath as a `filepath` parameter in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service).
 
-### Add in ROXcomposer
+## Add in ROXcomposer
 
 To learn how to connect your service to the ROXcomposer read the [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service) tutorial.
 
-### Full code
+## Full code
 
 `labelizer.py`:
 ```python3
