@@ -85,7 +85,7 @@ The `on_message` method might look like this:
     def on_message(self, msg, msg_id, parameters=None):
         label_data = self.get_label_data() # get the labels and their associated terms
         dispatch_msg = msg
-        self.logger.info("received message: {} ".format(msg))
+        self.logger.info("received message: " + str(msg))
 
         try:
             dispatch_msg = json.loads(msg) # create a json object from the message string
@@ -102,9 +102,9 @@ The `on_message` method might look like this:
             dispatch_msg = json.dumps(dispatch_msg) # convert back to string
 
         except json.decoder.JSONDecodeError:
-            self.logger.error("could not read incoming message as json: {}".format(msg))
+            self.logger.error("could not read incoming message as json:  " + str(msg))
 
-        self.logger.info("dispatching message: {}".format(dispatch_msg))
+        self.logger.info("dispatching message: " + str(dispatch_msg))
         return self.dispatch(dispatch_msg)
 ```
 
@@ -116,7 +116,6 @@ Here is the `get_label_data` function that is used in `on_message`:
         try:
             with open(self.filepath) as f:
                 label_data = json.load(f)
-                f.close()
                 return label_data
         except FileNotFoundError:
             self.logger.error("could not find file {}".format(self.filepath))
@@ -163,11 +162,8 @@ class Labelizer(base_service.BaseService):
         if 'filepath' in params:
             self.filepath = params['filepath']
 
-        self.msg = ''
-
     def on_message(self, msg, msg_id, parameters=None):
-        self.msg = msg
-        self.logger.info("received message: {} ".format(msg))
+        self.logger.info("received message: " + str(msg))
 
         label_data = self.get_label_data() # get the labels and their associated terms
         dispatch_msg = msg
@@ -187,9 +183,9 @@ class Labelizer(base_service.BaseService):
             dispatch_msg = json.dumps(dispatch_msg) # convert back to string
 
         except json.decoder.JSONDecodeError:
-            self.logger.error("could not read incoming message as json: {}".format(msg))
+            self.logger.error("could not read incoming message as json: " + str(msg))
 
-        self.logger.info("dispatching message: {}".format(dispatch_msg))
+        self.logger.info("dispatching message: " + str(dispatch_msg))
         return self.dispatch(dispatch_msg)
 
 
@@ -197,7 +193,6 @@ class Labelizer(base_service.BaseService):
         try:
             with open(self.filepath) as f:
                 label_data = json.load(f)
-                f.close()
                 return label_data
         except FileNotFoundError:
             self.logger.error("could not find file {}".format(self.filepath))
