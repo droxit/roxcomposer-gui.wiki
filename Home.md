@@ -16,6 +16,9 @@ To learn how to use the ROXcomposer, it's REST API and the GUI follow the tutori
 * [How to Build a Pipeline](How-to-Build-a-Pipeline)
 * [How to Send a Message](How-to-Send-a-Message)
 
+
+## Other
+
 If you want to contribute to the project please see
 
 * [How to Contribute](How-to-Contribute)
