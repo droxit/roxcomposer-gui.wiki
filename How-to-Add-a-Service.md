@@ -166,9 +166,6 @@ Now you will be able to reference your service class in the parameters JSON file
 classpath: "your_package.service.ServiceClassName"
 ```
 
-## Actually Using the Service
-Now your labelizer is running on the ROXcomposer, the next step would be to follow the [How to Build a Pipeline](How-to-Build-a-Pipeline) tutorial to make a pipeline with our labelizer so that we can send and label some data.
-
 ***
 
 [Next Page](How-to-Build-a-Pipeline) \
