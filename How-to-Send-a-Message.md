@@ -115,12 +115,3 @@ To view this additional information simply click on the message card and an info
 
 Congratulations! You have completed the tutorial on how to use the ROXcomposer and wrote your first service! \
 See [How to Contribute](How-to-Contribute) if you would like to add functionality or report a bug. 
-
-## Other Documentation
-
-There are multiple sources for documentation, visit the following pages to get docs of ROXcomposer, ROXconnector, REST API reference and JOTB service documentation:
-
-* [ROXcomposer documentation](https://github.com/droxit/roxcomposer/wiki)
-* [ROXconnector documentation](https://github.com/droxit/roxconnector/wiki)
-* [REST API reference](https://github.com/droxit/roxcomposer/wiki/REST-API)
-* [JOTB services documentation]() 
