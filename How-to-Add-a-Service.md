@@ -1,12 +1,12 @@
-Now that you have learned [how to write a service](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service) you will want to actually be able to use it with the ROXcomposer. \
+Now that you have learned [how to write a service](How-to-Write-a-Service) you will want to actually be able to use it with the ROXcomposer. \
 For that, the service must first be found by the ROXcomposer and you will have to provide the connection parameters. \
 You can either directly communicate with the composer via REST API, or use the GUI to facilitate the process of starting your service.
 
 In this tutorial step you will learn about:
 
-* [Service JSON Parameters](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#service-json-parameters)
-* [Start Service Using the REST API](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#start-service-using-the-rest-api)
-* [Start Service Using the GUI](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#start-service-using-the-gui)
+* [Service JSON Parameters](How-to-Add-a-Service#service-json-parameters)
+* [Start Service Using the REST API](How-to-Add-a-Service#start-service-using-the-rest-api)
+* [Start Service Using the GUI](How-to-Add-a-Service#start-service-using-the-gui)
 
 ## Service JSON Parameters
 
@@ -167,4 +167,11 @@ classpath: "your_package.service.ServiceClassName"
 ```
 
 ## Actually Using the Service
-Now your labelizer is running on the ROXcomposer, the next step would be to follow the [How to Build a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline) tutorial to make a pipeline with our labelizer so that we can send and label some data.
+Now your labelizer is running on the ROXcomposer, the next step would be to follow the [How to Build a Pipeline](How-to-Build-a-Pipeline) tutorial to make a pipeline with our labelizer so that we can send and label some data.
+
+***
+
+[Next Page](How-to-Build-a-Pipeline) \
+[Previous Page](How-to-Write-a-Service)
+
+***
