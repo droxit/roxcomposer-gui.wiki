@@ -1,12 +1,12 @@
-After following the [How to Add a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service) tutorial and connecting your service to the ROXcomposer you can learn here how to build a pipeline with it.
+After following the [How to Add a Service](How-to-Add-a-Service) tutorial and connecting your service to the ROXcomposer you can learn here how to build a pipeline with it.
 
 In the following tutorial you will learn about:
 
-* [What is a Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#what-is-a-pipeline)
-* [How to Build a Pipeline Using REST API](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#how-to-build-a-pipeline-using-rest-api)
-* [How to Build a Pipeline Using GUI](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#how-to-build-a-pipeline-using-gui)
-* [Pipeline Parameters](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#pipeline-parameters)
-* [Save and Restore Sessions](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#save-and-restore-sessions)
+* [What is a Pipeline](How-to-Build-a-Pipeline#what-is-a-pipeline)
+* [How to Build a Pipeline Using REST API](How-to-Build-a-Pipeline#how-to-build-a-pipeline-using-rest-api)
+* [How to Build a Pipeline Using GUI](How-to-Build-a-Pipeline#how-to-build-a-pipeline-using-gui)
+* [Pipeline Parameters](How-to-Build-a-Pipeline#pipeline-parameters)
+* [Save and Restore Sessions](How-to-Build-a-Pipeline#save-and-restore-sessions)
 
 ## What is a Pipeline 
 
@@ -16,7 +16,7 @@ If you want to use your services, you will have to build pipelines that contain 
 
 Pipelines are useful if you want to reuse a service for different purposes. You might want to use a service that converts a text to lowercase in a sentiment analysis pipeline, but you can also reuse it for a topic modeling pipeline. 
 
-Note however, that you will not have to create a new service if you want to use the Labelizer with a different label file. To learn how to avoid that read about [pipeline parameters](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#pipeline-parameters).
+Note however, that you will not have to create a new service if you want to use the Labelizer with a different label file. To learn how to avoid that read about [pipeline parameters](How-to-Build-a-Pipeline#pipeline-parameters).
 
 #### Good to Know
 
@@ -24,11 +24,11 @@ You can build a pipeline using the REST API or the GUI, but for either option yo
 This is due to the fact that the ROXcomposer does not have knowledge about a service until it is started. 
 
 Building your pipeline anew each time you want to use the ROXcomposer can be a time consuming task, which is why you have the option to save your session and later load it. \
-A session is simply a json containing information about the current pipelines and services on the composer and their parameters. Read more about this [here](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#save-and-restore-sessions).
+A session is simply a json containing information about the current pipelines and services on the composer and their parameters. Read more about this [here](How-to-Build-a-Pipeline#save-and-restore-sessions).
 
 ## How to Build a Pipeline Using REST API
 
-To build a pipeline with the REST API first start your service in the same way as you learned in the [previous step](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#start-service-using-the-rest-api):
+To build a pipeline with the REST API first start your service in the same way as you learned in the [previous step](How-to-Add-a-Service#start-service-using-the-rest-api):
 
 ```python3
 import json
@@ -84,7 +84,7 @@ Now you have a rudimentary pipeline containing the labelizer. Save your changes.
 
 ![save](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/pipelines/4_save.png)
 
-Nice! You're ready to finally send some data to the labelizer and see what comes out. Follow the [How To Send a Message]() tutorial to learn how to do that.
+Nice! You're ready to finally send some data to the labelizer and see what comes out. Follow the [How To Send a Message](How-to-Send-a-Message) tutorial to learn how to do that.
 
 ## Pipeline Parameters
 
@@ -149,3 +149,11 @@ To restore the session simply click the 'load session' button next to the save s
 Note that the services that were used in that session have to be **running!** to be able to restore the session.
 
 It is also highly recommended to rename the downloaded session file to something meaningful (like `labeling_session.json`), so that you will be able to find the right session later on.
+
+***
+
+[Next Page](How-to-Add-a-Service) \
+[Previous](How-to-Send-a-Message)
+
+***
+
