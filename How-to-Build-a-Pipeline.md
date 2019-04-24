@@ -152,8 +152,8 @@ It is also highly recommended to rename the downloaded session file to something
 
 ***
 
-[Next Page](How-to-Add-a-Service) \
-[Previous](How-to-Send-a-Message)
+[Next Page](How-to-Send-a-Message) \
+[Previous](How-to-Add-a-Service)
 
 ***
 
