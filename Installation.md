@@ -52,3 +52,12 @@ If the server has started successfully you can access the GUI by entering `http:
 
 
 Have fun using ROXcomposer-GUI!
+
+
+***
+
+[Next Page](How-to-Write-a-Service) \
+[Previous Page](Home)
+
+
+***
