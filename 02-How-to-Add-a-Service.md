@@ -2,7 +2,7 @@ Now that you have learned [How to Write a Service](https://github.com/droxit/ROX
 For that, the service must first be found by the ROXcomposer and you will have to provide the connection parameters. \
 You can either directly communicate with the composer via REST API, or use the GUI to facilitate the process of starting your service.
 
-In this tutorial you will learn about:
+In this tutorial step you will learn about:
 
 * [Service JSON Parameters](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#service-json-parameters)
 * [Start Service Using the REST API](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#start-service-using-the-rest-api)
