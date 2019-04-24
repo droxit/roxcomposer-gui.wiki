@@ -137,7 +137,7 @@ response = requests.post("http://localhost:7475/set_pipeline", data=json.dumps(p
 
 ## Save and Restore Sessions
 
-You do not have to rebuild your pipeline every time you use the ROXcomposer manually, simply use the restore session functionality. \
+You do not have to rebuild your pipeline every time you use the ROXcomposer manually, simply use the restore session functionality. 
 
 First, you will need a session object. Download it by clicking 'save session' in the lower right corner:
 
