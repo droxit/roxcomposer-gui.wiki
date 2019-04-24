@@ -102,7 +102,7 @@ And change the content to the path of the file.
 ![edit parameter](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/pipelines/6_custom_param.png)
 
 Don't forget to save the changes. \
-Generally, if your service was already running and you have changed it **you need to restart it** for the changes to reach the composer.
+Generally, if your service was already running and you have changed it's code **you need to restart it** for the changes to reach the composer.
 
 Now you will to change the `on_message` function of your labelizer to be able to parse the parameter:
 
