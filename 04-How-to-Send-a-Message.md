@@ -4,7 +4,9 @@ Once you have a pipeline ready for processing after [Building the Pipeline](http
 
 To send information to your pipeline navigate to the pipeline.
 
-![your finished pipeline](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/How_to_send_a_message-open_pipeline.png)
+#### Observation
+
+Before you send anything to your service make sure you are watching the service of interest. 
 
 Now, because we implemented the labelizer ourselves we know that it expects the input data to be json formatted:
 
@@ -20,7 +22,7 @@ You can get creative in how your pipeline communicates - you can even interrupt 
 
 Now let's send the message "I like tomatoes" and see what happens with it in our labelizer
 
-![send the message](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/How_to_send_a_message-send.png)
+![send the message](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/message/)
 
 ### Monitoring
 
