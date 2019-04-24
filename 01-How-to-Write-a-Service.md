@@ -1,5 +1,12 @@
 This tutorial will teach you how to write your own service. We will implement a labelizer that receives documents and labels it with a topic (e.g. "I like tomatoes" might receive the labels "fruit" and "red"). 
 
+In this tutorial step you will learn about:
+
+* [BaseService](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service#baseservice)
+* [Let's Write a Labelizer!](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service#lets-write-a-labelizer)
+* [Message handling](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service#message-handling)
+* [Full code](https://github.com/droxit/ROXcomposer-gui/wiki/01-How-to-Write-a-Service#full-code)
+
 ## BaseService
 
 To begin with, each service derives from `BaseService` and needs to implement the `on_message` method. The service must also be instantiated when the script is called.
@@ -28,7 +35,7 @@ if __name__ == '__main__':
 
 ### Service parameters
 
-The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached and can be extended with other settings, e.g. concerning logging. You can easily set these parameters using the GUI. See [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service#adding-the-parameters-in-the-gui) for details.
+The constructor's `params` object is important to initialize the service with its proper parameters. It is implemented as a dictionary containing all necessary information to run the service. That's mainly port and IP address on which the service should be reached and can be extended with other settings, e.g. concerning logging. You can easily set these parameters using the GUI. See [How to Add a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#start-service-using-the-gui) for details.
 
 ### Getting and Dispatching Information
 
@@ -140,11 +147,7 @@ As you can see this function uses a filepath to load the list of labels. The jso
 }
 ```
 
-To test the labelizer save this json file and provide its filepath as a `filepath` parameter when you register the service on the ROXcomposer in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service).
-
-## Add in ROXcomposer
-
-To learn how to connect your service to the ROXcomposer read the [How to Use a Service](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Use-a-Service) tutorial.
+To test the labelizer save this json file and provide its filepath as a `filepath` parameter when you register the service on the ROXcomposer in the [next step](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service).
 
 ## Full code
 
