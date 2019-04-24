@@ -111,7 +111,7 @@ def on_message(self, msg, msg_id, parameters=None):
     labelfile = ""
     if parameters:
         for parameter in parameters:
-            if "file" in parameter:
+            if "file=" in parameter:
                 labelfile = parameter.split("=")[1]  # get the filepath to the label file
     if labelfile:
        label_data = self.get_label_data(labelfile) # get the labels and their associated terms
