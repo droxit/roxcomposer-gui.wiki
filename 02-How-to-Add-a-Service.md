@@ -2,6 +2,12 @@ Now that you have learned [How to Write a Service](https://github.com/droxit/ROX
 For that, the service must first be found by the ROXcomposer and you will have to provide the connection parameters. \
 You can either directly communicate with the composer via REST API, or use the GUI to facilitate the process of starting your service.
 
+In this tutorial you will learn about:
+
+* [Service JSON Parameters](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#service-json-parameters)
+* [Start Service Using the REST API](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#start-service-using-the-rest-api)
+* [Start Service Using the GUI](https://github.com/droxit/ROXcomposer-gui/wiki/02-How-to-Add-a-Service#start-service-using-the-gui)
+
 ## Service JSON Parameters
 
 Each service must have certain parameters before it can be started on the ROXcomposer. You can also add optional parameters that are used inside the service, but the following parameters are absolutely required for the service to run:
@@ -63,7 +69,7 @@ Here is an example with the logging parameters:
 ```
 
 
-## Start service using the REST API
+## Start Service Using the REST API
 
 So far, you have the files `labelizer.py` (the service script) and `labeled_words.json` (the labels list that the labelizer uses) in your file system. \
 Now, save a parameter JSON file (`labelizer.json`) with the services' parameters: 
@@ -110,7 +116,7 @@ Running this script should yield the following line:
 
 `{"message":"service [labelizer] created"}`
 
-## Start service using the GUI
+## Start Service Using the GUI
 
 For GUI use you can simply go to the services page and add a new service:
 
