@@ -50,6 +50,5 @@ Then change back into the directory where the GUI is located at and run `./manag
 
 If the server has started successfully you can access the GUI by entering `http://localhost:8000` into your browser.
 
-## Connecting to ROXcomposer
 
-## Importing your Services
+Have fun using ROXcomposer-GUI!
