@@ -2,10 +2,12 @@ Once you have a pipeline ready for processing after [Building the Pipeline](http
 
 In the following tutorial step you will learn about:
 
-* [Observation]()
-* [How to Send a Message via GUI]()
-* [How to Send a Message via REST API]()
-* [Monitoring]()
+* [Observation](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#observation)
+* [How to Send a Message via GUI](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#how-to-send-a-message-via-gui)
+* [How to Send a Message via REST API](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#how-to-send-a-message-via-rest-api)
+* [Monitoring](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#monitoring)
+* [Further Information](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#further-information)
+* [Other Documentation](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#other-documentation)
 
 ## Observation
 
@@ -103,7 +105,7 @@ See [How to Contribute]() if you would like to add functionality or report a bug
 
 There are multiple sources for documentation, visit the following pages to get docs of ROXcomposer, ROXconnector, REST API reference and JOTB service documentation:
 
-* [ROXcomposer documentation]()
-* [ROXconnector documentation]()
-* [REST API reference]()
-* [JOTB services documentation]()
+* [ROXcomposer documentation](https://github.com/droxit/roxcomposer/wiki)
+* [ROXconnector documentation](https://github.com/droxit/roxconnector/wiki)
+* [REST API reference](https://github.com/droxit/roxcomposer/wiki/REST-API)
+* [JOTB services documentation]() 
