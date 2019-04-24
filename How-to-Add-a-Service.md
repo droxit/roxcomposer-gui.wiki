@@ -153,18 +153,23 @@ This is nice if you only develop a single service that is for your personal use.
 
 #### Classpath
 
-To make your package available as a python packe run the following lines in the location of your code:
-
-```
-make python-package
-make install
-```
-
-Now you will be able to reference your service class in the parameters JSON file as follows:
+You can also reference your service class in the parameters JSON file as follows:
 
 ```
 classpath: "your_package.service.ServiceClassName"
 ```
+This requires that your services are somehow installed in the python environment, for example by creating and installing a python package.
+
+For this you first need to have the according python-package folder structure and a valid setup.py script present in where you have your custom services.
+
+You can then run
+
+```
+python3 setup.py sdist
+pip3 install custom_services.tar.gz
+```
+to make and install your custom package. Depending on your code you might need to adapt these commands.
+For a full tutorial about python-packaging, visit: https://packaging.python.org/tutorials/packaging-projects/
 
 ***
 
