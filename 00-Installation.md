@@ -18,10 +18,21 @@ Make sure that you have a clean Python 3 installation. For properly installing P
 
 1. First, download the ROXcomposer from here: https://github.com/droxit/roxcomposer and unpack it into a directory on your machine (or use `git clone`)
 
-2. Change into this directory and execute ```make python-package``` to build a python package with the base functionality of ROXcomposer.
+2. Change into this directory and execute `make python-package` to build a python package with the base functionality of ROXcomposer.
 
-3. 
+3. Execute `make demo-package` which downloads and builds ROXconnector needed for ROXcomposer automatically and creates a package with a completely runnable ROXcomposer.
 
+4. If `make demo-package` fails to find ROXconnector or asks for an artifact repository, perform steps 5-7. Otherwise skip to step 8.
+
+5. Download or clone ROXconnector from https://github.com/droxit/roxconnector and change into the directory.
+
+6. Execute `npm pack` and move the resulting roxconnector*.tar into the ./build folder of ROXcomposer.
+
+7. Execute `make demo-package`
+
+8. To install ROXcomposer to a specific location use `make deploy-demo`. If this doesn't work change into ./build/roxcomposer* and execute the `install.sh` script either by using `./install.sh --user` if you want to install ROXcomposer for this user only or execute the script with super-user rights if you want to install ROXcomposer globally.
+
+9. Done. You can test if ROXcomposer is correctly installed by executing the `./start_server.sh` script in the installation destination directory
 
 Full installation guide: https://github.com/droxit/roxcomposer/blob/master/doc/installation.md
 
