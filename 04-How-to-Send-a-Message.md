@@ -64,6 +64,21 @@ To observe what happens with information inside a service we have **logging** an
 
 #### Logging
 
+Logs can be viewed in the **Logs** page and are displayed according to its receival date, i.e. the top most log line is the oldest and the lowest one the newest. \
+Logs are pulled from the ROXconnector and saved to an internal database. Per default, **logs are deleted after one day**.
+
+There are different types of logs: **Service logs** and **System logs**. 
+
+Service logs are sent by the ROXcomposer when services are being watched and contain information about the service's activity, e.g. when a message was received or dispached by that service. Service logs have the following parameters:
+
+* Service - the name of the service
+* Message - the message the service is sending (e.g. 'received' for when a message is received or 'started' when the service was started)
+* Level - log level 
+
+System logs do not have a defined structure and they are produced inside the ROXcomposer, e.g. when an exception is encountered or when a service crashes due to missing exception handling. 
+
+#### Logging with the Labelizer
+
 The labelizer produces logs at two points in the pipeline: once when the message is received, to state what the message was, and once at dispatch to show what happened to the message:
 
 ```python
