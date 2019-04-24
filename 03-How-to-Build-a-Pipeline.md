@@ -16,7 +16,7 @@ If you want to use your services, you will have to build pipelines that contain 
 
 Pipelines are useful if you want to reuse a service for different purposes. You might want to use a service that converts a text to lowercase in a sentiment analysis pipeline, but you can also reuse it for a topic modeling pipeline. 
 
-Note however, that you will not have to create a new service if you want to use the Labelizer with a different label file. To learn how to avoid that read about [pipeline parameters]().
+Note however, that you will not have to create a new service if you want to use the Labelizer with a different label file. To learn how to avoid that read about [pipeline parameters](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#pipeline-parameters).
 
 #### Good to Know
 
@@ -24,7 +24,7 @@ You can build a pipeline using the REST API or the GUI, but for either option yo
 This is due to the fact that the ROXcomposer does not have knowledge about a service until it is started. 
 
 Building your pipeline anew each time you want to use the ROXcomposer can be a time consuming task, which is why you have the option to save your session and later load it. \
-A session is simply a json containing information about the current pipelines and services on the composer and their parameters. Read more about this [here]().
+A session is simply a json containing information about the current pipelines and services on the composer and their parameters. Read more about this [here](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline#save-and-restore-sessions).
 
 ## How to Build a Pipeline Using REST API
 
