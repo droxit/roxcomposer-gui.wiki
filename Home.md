@@ -10,24 +10,19 @@ The ROXcomposer doesn't work alone, it comes in a stack. To be able to communica
 
 To learn how to use the ROXcomposer, it's REST API and the GUI follow the tutorial in this order:
 
-* [Installation]()
-* [How to Write a Service]()
-* [How to Add a Service]()
-* [How to Build a Pipeline]()
-* [How to Send a Message]()
+* [Installation](Installation)
+* [How to Write a Service](How-to-Write-a-Service)
+* [How to Add a Service](How-to-Add-a-Service)
+* [How to Build a Pipeline](How-to-Build-a-Pipeline)
+* [How to Send a Message](How-to-Send-a-Message)
 
 If you want to contribute to the project please see
 
-* [How to Contribute]()
+* [How to Contribute](How-to-Contribute)
 
-## Other Documentation
+If you want to see documentation for ROXcomposer, ROXconnector or example services see
 
-There are multiple sources for documentation, visit the following pages to get docs of ROXcomposer, ROXconnector, REST API reference and JOTB service documentation:
-
-* [ROXcomposer documentation](https://github.com/droxit/roxcomposer/wiki)
-* [ROXconnector documentation](https://github.com/droxit/roxconnector/wiki)
-* [REST API reference](https://github.com/droxit/roxcomposer/wiki/REST-API)
-* [JOTB services documentation]() 
+* [Other Documentation](Other-Documentation)
 
 
 ***
