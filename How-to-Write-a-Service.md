@@ -231,7 +231,7 @@ if __name__ == '__main__':
 ***
 
 [Next Page](How-to-Add-a-Service) \
-[Previous Page](Installation)
+[Previous Page](Start-the-GUI)
 
 
 ***
