@@ -49,7 +49,7 @@ or, if you are using classpath:
 Intuitively, the `port` and `ip` keys specify port and IP address on which the service should be started, i.e. `http://127.0.0.1:4010` in this case. \
 The `name` parameter contains a corresponding service name. \
 **Attention!** The `name` of your service should not contain special characters or spaces. \
-Using a `logging` parameter, you are able to define how logs should be handled. For example a subparameter `filename` will tell the ROXcomposer where to write the log to, and `level` indicates at which severity level the log should be written.
+Using a `logging` parameter, you are able to define how logs should be handled. For example a subparameter `logpath` will tell the ROXcomposer where to write the log to, and `level` indicates at which severity level the log should be written.
 
 Here is an example with the logging parameters:
 
