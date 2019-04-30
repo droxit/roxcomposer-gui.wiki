@@ -44,7 +44,8 @@ import json
 import requests
 
 message_text = {"document": "I like tomatoes"}
-# name should contain the name of an active pipeline, while data can be any message you want to send to this pipeline
+# name should contain the name of an active pipeline,
+# while data can be any message you want to send to this pipeline
 message_info = {"name": "labelizer_pipe", "data": message_text}
 
 # send the message
