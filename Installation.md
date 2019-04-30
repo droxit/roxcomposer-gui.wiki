@@ -53,8 +53,6 @@ Have fun using ROXcomposer-GUI!
 
 ***
 
-[Next Page](Start-the-GUI) \
-[Previous Page](Home)
-
+[Previous Page](Home) <div style="text-align: right"> [Next Page](Start-the-GUI) </div>
 
 ***
