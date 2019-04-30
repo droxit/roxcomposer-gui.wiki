@@ -13,7 +13,7 @@ and us a good deal of inspiration.
 
 ## Steps to Contribute
 
-* Read the [ROXcomposer Wiki](https://github.com/droxit/ROXcomposer-gui/wiki) and follow the [GUI tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial)
+* Read the [ROXcomposer Wiki](https://github.com/droxit/roxcomposer/wiki) and follow the [GUI tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial)
 to learn how to use the ROXcomposer for local development.
 * You want to work on a GitHub issue? Check if it is not already assigned
 to someone. If it is free, you claim it by commenting on the issue that you
