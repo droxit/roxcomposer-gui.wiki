@@ -1,4 +1,4 @@
-ROXcomposer-GUI communicates with a running ROXcomposer instance using a REST-API to display available and running services and pipelines, sends messages to pipelines and keeps track of the status and logs of the messages and services.
+ROXcomposer-GUI communicates with a running ROXcomposer instance using a REST-API to display available and running services and pipelines, send messages to pipelines and keep track of the status and logs of the messages and services.
 
 To use the ROXcomposer-GUI and explore it's capabilities you need to have a working installation of ROXcomposer on your system. ROXcomposer orchestrates the communication between microservices that process incoming data using pipelines.
 
