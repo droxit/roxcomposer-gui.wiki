@@ -2,12 +2,12 @@ Once you have a pipeline ready for processing after [Building the Pipeline](http
 
 In the following tutorial step you will learn about:
 
-* [Observation](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#observation)
-* [How to Send a Message via GUI](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#how-to-send-a-message-via-gui)
-* [How to Send a Message via REST API](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#how-to-send-a-message-via-rest-api)
-* [Monitoring](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#monitoring)
-* [Further Information](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#further-information)
-* [Other Documentation](https://github.com/droxit/ROXcomposer-gui/wiki/04-How-to-Send-a-Message#other-documentation)
+* [Observation](How-to-Send-a-Message#observation)
+* [How to Send a Message via GUI](How-to-Send-a-Message#how-to-send-a-message-via-gui)
+* [How to Send a Message via REST API](How-to-Send-a-Message#how-to-send-a-message-via-rest-api)
+* [Monitoring](How-to-Send-a-Message#monitoring)
+* [Further Information](How-to-Send-a-Message#further-information)
+* [Other Documentation](How-to-Send-a-Message#other-documentation)
 
 ## Observation
 
