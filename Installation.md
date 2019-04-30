@@ -45,11 +45,8 @@ The installation of ROXcomposer-GUI is done in two easy steps:
 1. Download and extract or clone ROXcomposer-GUI into a directory
 2. Execute the `./install.sh` script in the directory
 
-To run the GUI you need to have a running instance of ROXcomposer. To do this, change into the installation directory of ROXcomposer, execute the `./start_server.sh` script and wait for the server to start.
-Then change back into the directory where the GUI is located at and run `./manage.py runserver`.
-
-If the server has started successfully you can access the GUI by entering `http://localhost:8000` into your browser.
-
+The GUI is now installed in the directory you are currently in.
+For more information about how to start the ROXcomposer-GUI, go to the [next page](Start-the-GUI).
 
 Have fun using ROXcomposer-GUI!
 
