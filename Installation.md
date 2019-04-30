@@ -56,7 +56,7 @@ Have fun using ROXcomposer-GUI!
 
 ***
 
-[Next Page](How-to-Write-a-Service) \
+[Next Page](Start-the-GUI) \
 [Previous Page](Home)
 
 
