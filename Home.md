@@ -11,6 +11,7 @@ The ROXcomposer doesn't work alone, it comes in a stack. To be able to communica
 To learn how to use the ROXcomposer, it's REST API and the GUI follow the tutorial in this order:
 
 * [Installation](Installation)
+* [Starting the GUI](Start-the-GUI)
 * [How to Write a Service](How-to-Write-a-Service)
 * [How to Add a Service](How-to-Add-a-Service)
 * [How to Build a Pipeline](How-to-Build-a-Pipeline)
