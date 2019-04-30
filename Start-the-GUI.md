@@ -16,7 +16,8 @@ cd roxgui
 python3 manage.py runserver
 ```
 
-The GUI should now be running.
+If the GUI server has successfully started, you can access the GUI by entering `localhost:800` in your browser.
+
 
 ***
 
