@@ -48,7 +48,8 @@ message_text = {"document": "I like tomatoes"}
 message_info = {"name": "labelizer_pipe", "data": message_text}
 
 # send the message
-response = requests.post("http://localhost:7475/post_to_pipeline", data=json.dumps(message_info),
+response = requests.post("http://localhost:7475/post_to_pipeline",
+                         data=json.dumps(message_info),
                          headers={"content-type": "application/json"})
 print(response.text)
 ```
