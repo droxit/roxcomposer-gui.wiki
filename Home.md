@@ -20,9 +20,9 @@ To learn how to use the ROXcomposer, it's REST API and the GUI follow the tutori
 
 ## Other
 
-If you want to contribute to the project please see
+### How to Contribute
 
-* [How to Contribute](How-to-Contribute)
+If you want to contribute to the ROXcomposer or one of its associated projects (GUI, ROXconnector or service packages), see our [How to Contribute](How-to-Contribute) guidelines and please follow the [Code of Conduct](Code-of-Conduct) in your contributions.
 
 If you want to see documentation for ROXcomposer, ROXconnector or example services see
 
