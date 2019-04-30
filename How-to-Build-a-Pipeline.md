@@ -146,14 +146,15 @@ First, you will need a session object. Download it by clicking 'save session' in
 Now you have a session that contains your pipelines and any parameters that you added to your services. \
 To restore the session simply click the 'load session' button next to the save session button. Choose the file on your system that you downloaded and your session will be restored.
 
-Note that the services that were used in that session have to be **running!** to be able to restore the session.
+Note that the services that were used in that session have to be **running!** and need to have the same name in the current ROXcomposer-GUI instance to be able to restore the session.
 
 It is also highly recommended to rename the downloaded session file to something meaningful (like `labeling_session.json`), so that you will be able to find the right session later on.
 
 ***
 
-[Next Page](How-to-Send-a-Message) \
 [Previous](How-to-Add-a-Service)
+
+[Next Page](How-to-Send-a-Message)
 
 ***
 
