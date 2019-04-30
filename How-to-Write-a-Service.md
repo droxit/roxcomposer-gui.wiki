@@ -230,8 +230,9 @@ if __name__ == '__main__':
 
 ***
 
-[Next Page](How-to-Add-a-Service) \
 [Previous Page](Start-the-GUI)
+
+[Next Page](How-to-Add-a-Service)
 
 
 ***
