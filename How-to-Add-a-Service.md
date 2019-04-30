@@ -37,7 +37,7 @@ or, if you are using classpath:
 
 ```json
 {
- "path": "path.to.your_service.YourServiceClass", 
+ "classpath": "path.to.your_service.YourServiceClass", 
  "params": {
      "ip": "127.0.0.1", 
      "port": 4010, 
