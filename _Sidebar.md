@@ -6,6 +6,8 @@
 
  [Installation](Installation)
 
+ [Start the GUI](Start-the-GUI)
+
  [How to Write a Service](How-to-Write-a-Service)
 
  [How to Add a Service](How-to-Add-a-Service)
