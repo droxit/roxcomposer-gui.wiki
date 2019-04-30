@@ -9,7 +9,7 @@ cd path/to/roxcomposer
 ```
 
 ## Start GUI
-To start the GUI navigate to the GUI folder and run the django command to start the server:
+To start the ROXcomposer-GUI navigate to the GUI folder and run the django command to start the server:
 
 ```
 cd roxgui
