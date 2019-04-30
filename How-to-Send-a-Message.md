@@ -7,7 +7,6 @@ In the following tutorial step you will learn about:
 * [How to Send a Message via REST API](How-to-Send-a-Message#how-to-send-a-message-via-rest-api)
 * [Monitoring](How-to-Send-a-Message#monitoring)
 * [Further Information](How-to-Send-a-Message#further-information)
-* [Other Documentation](How-to-Send-a-Message#other-documentation)
 
 ## Observation
 
