@@ -10,7 +10,7 @@ In the following tutorial step you will learn about:
 
 ## Observation
 
-Before you send anything to your service make sure you are **watching** the service of interest. Watching is a mechanism that makes the logs of the watched service visible. This means that you will not see any logs until you are watching a service that receives data. \
+Before you send anything to your service make sure you are **watching** the service of interest. Watching is a mechanism that makes the logs of the watched service visible. This means that you will not see any logs until you are watching a service that receives data.
 
 Being able to control which services you are watching allows you to have a clean log, which can be great for debugging when you only want to see logs of the service you are working on, or set some points of interest that log intermediate steps.
 
