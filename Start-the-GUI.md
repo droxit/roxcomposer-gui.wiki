@@ -21,8 +21,10 @@ If the GUI server has successfully started, you can access the GUI by entering `
 
 ***
 
-[Next Page](How-to-Write-a-Service) \
 [Previous Page](Installation)
+
+[Next Page](How-to-Write-a-Service)
+
 
 
 ***
