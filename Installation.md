@@ -55,6 +55,6 @@ Have fun using ROXcomposer-GUI!
 
 [Previous Page](Home)
 
-<p style="text-align: center;">[Next Page](Start-the-GUI)</p>
+[<p style="text-align: center;">Next Page</p>](Start-the-GUI)
 
 ***
