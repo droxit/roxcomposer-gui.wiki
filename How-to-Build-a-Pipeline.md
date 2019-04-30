@@ -23,7 +23,7 @@ Note however, that you will not have to create a new service if you want to use 
 You can build a pipeline using the REST API or the GUI, but for either option you will have to make sure that the services you want in your pipe are **running** on the ROXcomposer. \
 This is due to the fact that the ROXcomposer does not have knowledge about a service until it is started. 
 
-Building your pipeline anew each time you want to use the ROXcomposer can be a time consuming task, which is why you have the option to save your session and later load it. \
+Building your pipeline anew each time you want to use the ROXcomposer can be a time consuming task, which is why you have the option to save your session and load it afterwards. \
 A session is simply a json containing information about the current pipelines and services on the composer and their parameters. Read more about this [here](How-to-Build-a-Pipeline#save-and-restore-sessions).
 
 ## How to Build a Pipeline Using REST API
