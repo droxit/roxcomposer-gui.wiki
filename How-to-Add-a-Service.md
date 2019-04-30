@@ -173,7 +173,8 @@ For a full tutorial about python-packaging, visit: https://packaging.python.org/
 
 ***
 
-[Next Page](How-to-Build-a-Pipeline) \
 [Previous Page](How-to-Write-a-Service)
+
+[Next Page](How-to-Build-a-Pipeline)
 
 ***
