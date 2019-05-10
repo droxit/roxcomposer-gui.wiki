@@ -18,6 +18,7 @@ python3 manage.py runserver
 
 If the GUI server has successfully started, you can access the GUI by entering `localhost:800` in your browser.
 
+![GUI](https://github.com/droxit/ROXcomposer-gui/blob/master/tutorial_imgs/Gui.png)
 
 ***
 
