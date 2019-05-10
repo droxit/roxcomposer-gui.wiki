@@ -1,4 +1,4 @@
-Once you have a pipeline ready for processing after [Building the Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/03-How-to-Build-a-Pipeline), you will want to actually send data and see what happens to it.
+Once you have a pipeline ready for processing after [Building the Pipeline](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Build-a-Pipeline), you will want to actually send data and see what happens to it.
 
 In the following tutorial step you will learn about:
 
