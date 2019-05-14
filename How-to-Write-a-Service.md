@@ -20,7 +20,8 @@ class YourService(base_service.BaseService):
         super().__init__(params)
 
     def on_message(self, msg, msg_id, parameters=None):
-        return self.dispatch(msg)
+        new_msg = do_stuff_with(msg)
+        self.dispatch(new_msg)
 
 
 if __name__ == '__main__':
